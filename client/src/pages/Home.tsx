@@ -240,7 +240,6 @@ export default function Home() {
               <p className="lead-paragraph">ドードーは、二つの頭を持つ走るポケモンとして知られている。図鑑には「飛べない鳥」と記され、誰もそれを疑わなかった。</p>
               <p>だが、現場で観察を続けると、ひとつの別の可能性が浮かび上がる。丸い胴。濡れた地面を好む足取り。雨の前にだけ揃う、低く湿った声。</p>
               <p>これは、鳥の特徴を失った鳥ではない。<Note>鳥の姿を借りたカエル</Note>なのではないか。</p>
-              <div className="intro-callout"><FlaskConical size={18} /><span>ここから先は、公式設定ではなく<br /><b>ひとつの架空の仮説</b>として読んでほしい。</span></div>
             </div>
           </Reveal>
         </section>
